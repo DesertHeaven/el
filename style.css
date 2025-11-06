@@ -1,0 +1,51 @@
+/*накидал стилей для нашего примера*/
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    gap: 20px;
+    text-align: center;
+}
+.title__img img{
+    max-height: 30px;
+    max-width: 30px;
+}
+.main__title {
+    font-family: Roboto, sans-serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: lightcoral;
+    text-shadow: 1px 1px 1px red;
+}
+
+#main__bth {
+    padding: 10px 20px;
+    border-radius: 35px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    cursor: pointer;
+    background: white;
+    transition: background-color 0.5s, color 0.5s, opacity 0.5s;
+}
+
+#main__bth:hover {
+    background-color: lawngreen;
+}
+
+#main__bth:active {
+    opacity: 0.2;
+}
+
+#main__text {
+    font-size: 18px;
+    color: #333;
+    min-height: 30px;
+    font-style: italic;
+}
+
+
+
+
